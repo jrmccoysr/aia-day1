@@ -70,7 +70,8 @@ if __name__ == "__main__":
     print("Randomly generated starting weights: ")
     print(neural_net.weights)
 
-    training_iterations = 10000
+    training_iterations = 1000
+
 
     # do the training
     neural_net.train_net(training_inputs, training_outputs, training_iterations)
